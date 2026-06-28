@@ -1,0 +1,7 @@
+flights.db
+*.db
+*.png
+cron.log
+.env
+__pycache__/
+*.pyc
